@@ -1,0 +1,23 @@
+#btnArriba {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px;
+}
+
+img{
+    display: block;
+    margin: auto;
+    width: 600px;
+}
+html{scroll-behavior:smooth;
+}
+
+.texto-poema {
+    text-align: center;      /* Lo pone al medio */
+    font-size: 40px;         /* Lo hace más grande (ajusta el número a tu gusto) */
+    color: #FF5733 ;          /* Cambia el color (puedes usar "blue", "red", etc.) */
+    font-family: Arial, sans-serif; /* Cambia el tipo de letra */
+    line-height: 1.6;        /* Separa un poco las líneas para que se lea mejor */
+    margin-top: 20px;        /* Le da espacio respecto a la imagen */
+}
